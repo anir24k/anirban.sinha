@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anirban Sinha | Global Head of Quality Engineering, Enterprise Delivery &amp; AI Transformation</title>
+  <meta name="description" content="Anirban Sinha — Global Head of Quality Engineering, VP Enterprise Delivery & GCC Leader (0 to 350+ FTEs, $85M P&L) & Data-Sovereign AI Transformation. Available for Executive Leadership & Fractional Advisory." />
+  <style>
+    :root {
+      --navy: #17365D;
+      --navy-dark: #0F2542;
+      --accent: #006699;
+      --accent-light: #E6F2F8;
+      --whatsapp: #15803D;
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --text: #1E293B;
+      --muted: #475569;
+      --border: #E2E8F0;
+      --success: #0F766E;
+      --radius: 10px;
+      --shadow: 0 4px 20px rgba(15, 37, 66, 0.06);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html {
+      scroll-behavior: smooth;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-wrap {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0.85rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    .brand { font-weight: 800; font-size: 1.15rem; color: var(--navy); text-decoration: none !important; }
+    .brand span { color: var(--accent); font-weight: 600; font-size: 0.86rem; margin-left: 0.35rem; }
+    nav ul { list-style: none; display: flex; gap: 1.15rem; align-items: center; flex-wrap: wrap; }
+    nav a { color: var(--text); font-size: 0.87rem; font-weight: 600; }
+    .nav-cta {
+      background: var(--navy);
+      color: #fff !important;
+      padding: 0.45rem 0.95rem;
+      border-radius: 6px;
+      text-decoration: none !important;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 65%, #1E4976 100%);
+      color: #fff;
+      padding: 4.5rem 1.5rem 5.8rem;
+    }
+    .hero-inner, .container { max-width: 1160px; margin: 0 auto; }
+    .eyebrow {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 1.15rem;
+      color: #E0F2FE;
+    }
+    .hero h1 {
+      font-size: clamp(1.85rem, 3.8vw, 2.75rem);
+      line-height: 1.18;
+      font-weight: 800;
+      max-width: 880px;
+      margin-bottom: 1rem;
+    }
+    .hero p.lead {
+      font-size: 1.06rem;
+      color: #CBD5E1;
+      max-width: 840px;
+      margin-bottom: 1.85rem;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.9rem; }
+    .btn {
+      display: inline-block;
+      padding: 0.78rem 1.4rem;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.93rem;
+      cursor: pointer;
+      border: none;
+      text-decoration: none !important;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.95; }
+    .btn-primary { background: #fff; color: var(--navy); }
+    .btn-wa { background: #22C55E; color: #052E16; }
+    .btn-outline { background: transparent; color: #fff; border: 1.5px solid rgba(255, 255, 255, 0.55); }
+
+    /* Impact Strip */
+    .metrics-wrap {
+      max-width: 1160px;
+      margin: -3rem auto 0;
+      padding: 0 1.5rem;
+      position: relative;
+      z-index: 10;
+    }
+    .metrics-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+    .metric-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      box-shadow: var(--shadow);
+    }
+    .metric-val { font-size: 1.38rem; font-weight: 800; color: var(--navy); margin-bottom: 0.3rem; }
+    .metric-desc { font-size: 0.85rem; color: var(--muted); }
+
+    /* Sections */
+    section { padding: 4.2rem 1.5rem; }
+    section.alt {
+      background: #fff;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .tag-label {
+      text-transform: uppercase;
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      display: block;
+      margin-bottom: 0.35rem;
+    }
+    h2 {
+      font-size: clamp(1.5rem, 3vw, 2.02rem);
+      color: var(--navy);
+      font-weight: 800;
+      margin-bottom: 0.55rem;
+    }
+    .sec-sub { color: var(--muted); max-width: 820px; margin-bottom: 2.1rem; font-size: 0.98rem; }
+
+    /* Grids & Cards */
+    .two-col, .case-grid, .contact-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.65rem;
+      box-shadow: var(--shadow);
+    }
+    .card h3 { color: var(--navy); font-size: 1.12rem; margin-bottom: 0.65rem; }
+    .clean-list { list-style: none; }
+    .clean-list li {
+      padding-left: 1.2rem;
+      position: relative;
+      margin-bottom: 0.5rem;
+      font-size: 0.93rem;
+    }
+    .clean-list li::before {
+      content: "▪";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: bold;
+    }
+
+    /* Skills Matrix */
+    .skills-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .skills-table td {
+      border: 1px solid var(--border);
+      padding: 0.85rem 1rem;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--navy);
+      width: 25%;
+    }
+    .skills-table tr:nth-child(odd) td { background: #F4F7FA; }
+
+    /* Advisory Packages */
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.35rem; }
+    .pkg-badge {
+      display: inline-block;
+      background: var(--accent-light);
+      color: var(--navy);
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 0.2rem 0.6rem;
+      border-radius: 5px;
+      margin-bottom: 0.65rem;
+    }
+
+    /* XYZ Case Studies */
+    .xyz-block { margin-top: 0.65rem; font-size: 0.91rem; }
+    .xyz-row { margin-bottom: 0.55rem; }
+    .xyz-label {
+      display: inline-block;
+      font-weight: 800;
+      color: var(--navy);
+      min-width: 118px;
+    }
+    .impact-box {
+      margin-top: 0.85rem;
+      padding: 0.85rem 1rem;
+      background: #F0FDF4;
+      border: 1px solid #BBF7D0;
+      border-left: 4px solid #16A34A;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      color: #14532D;
+    }
+
+    /* Career Timeline */
+    .timeline { border-left: 2.5px solid var(--accent); margin-left: 0.6rem; padding-left: 1.65rem; }
+    .t-item { position: relative; margin-bottom: 2rem; }
+    .t-item::before {
+      content: "";
+      position: absolute;
+      left: -2.16rem;
+      top: 0.35rem;
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: var(--navy);
+      border: 3px solid #fff;
+      box-shadow: 0 0 0 2px var(--accent);
+    }
+    .t-role { font-size: 1.08rem; font-weight: 800; color: var(--navy); }
+    .t-meta { font-size: 0.86rem; font-weight: 600; color: var(--accent); margin-bottom: 0.5rem; }
+
+    /* Training & Credentials */
+    .cred-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem; }
+    .verify-btn {
+      display: inline-block;
+      margin-top: 0.35rem;
+      font-size: 0.81rem;
+      font-weight: 700;
+      color: var(--success);
+      background: #F0FDFA;
+      border: 1px solid #CCFBF1;
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+    }
+    .pill-wrap { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 0.7rem; }
+    .pill {
+      background: #EFF6FF;
+      color: var(--navy);
+      border: 1px solid #DBEAFE;
+      padding: 0.25rem 0.6rem;
+      border-radius: 6px;
+      font-size: 0.81rem;
+      font-weight: 600;
+    }
+
+    /* Contact */
+    .contact-panel { background: var(--navy); color: #fff; border-radius: var(--radius); padding: 2rem; }
+    .contact-panel h3 { color: #fff; font-size: 1.3rem; margin-bottom: 0.4rem; }
+    .contact-panel p { color: #CBD5E1; margin-bottom: 1.15rem; font-size: 0.94rem; }
+    .form-group { margin-bottom: 0.95rem; }
+    .form-group label { display: block; font-size: 0.85rem; font-weight: 700; color: var(--navy); margin-bottom: 0.3rem; }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%;
+      padding: 0.68rem 0.85rem;
+      border: 1px solid #CBD5E1;
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 0.93rem;
+    }
+
+    footer {
+      background: var(--navy-dark);
+      color: #94A3B8;
+      text-align: center;
+      padding: 1.8rem 1rem;
+      font-size: 0.85rem;
+    }
+
+    @media (max-width: 900px) {
+      .metrics-grid, .two-col, .case-grid, .contact-grid { grid-template-columns: 1fr; }
+      .skills-table td { display: block; width: 100%; }
+      nav ul { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-wrap">
+      <a href="#" class="brand">Anirban Sinha <span>| QE, Delivery &amp; AI Leadership</span></a>
+      <nav>
+        <ul>
+          <li><a href="#profile">Profile</a></li>
+          <li><a href="#skills">Core Skills</a></li>
+          <li><a href="#advisory">Advisory</a></li>
+
+
